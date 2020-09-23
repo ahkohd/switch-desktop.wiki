@@ -1,1 +1,3 @@
-* ## [What's Switch](/about)
+👋 Howdy! Here you find frequently asked questions (FAQs) about **Switch.**
+
+* ### [What's Switch](/about)
