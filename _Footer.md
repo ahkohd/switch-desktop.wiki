@@ -1,0 +1,1 @@
+[Get Switch now!](https://get-switch.app/)
