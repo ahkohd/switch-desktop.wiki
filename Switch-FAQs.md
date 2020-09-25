@@ -1,4 +1,4 @@
-👋 Howdy! Here you find frequently asked questions (FAQs) about **Switch.**
+👋 Howdy! Here you find frequently asked questions (FAQs).
 
 * ### [What's Switch?](/about)
 * ### [What does Switch do?](/about)
