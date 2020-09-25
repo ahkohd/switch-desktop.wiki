@@ -1,4 +1,4 @@
-### Be the Speedster ⚡️
+### Switch - Be the Speedster ⚡️
 
 * [⬇️ Download](https://get-switch.app/)
 * [🏷 Pricing](https://get-switch.app/#pricing)
