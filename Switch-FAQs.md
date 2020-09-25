@@ -1,6 +1,5 @@
 👋 Howdy! Here you find frequently asked questions (FAQs) about **Switch.**
-Legends:
-🍏 - MacOS
+
 * ### [What's Switch?](/about)
 * ### [What does Switch do?](/about)
 * ### [How do I setup Switch on macOS?](/about)
