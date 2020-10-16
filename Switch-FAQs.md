@@ -21,6 +21,13 @@ Please not some functionalities are platform specific. As an example, <b>expand/
 is only available on <b>macOS</b>.
 </details>
 
+<details>
+ <summary><b>What's Switch free or paid?</b></summary>
+Switch's Windows version is free and open source (Please consider donating to encourage the developers)<br>
+meanwhile the <b>macOS<b> version is paid and closed sourced.
+</details>
+
+
 
 * ### [What does Switch do?](/about)
 * ### [How do I setup Switch on macOS?](/about)
