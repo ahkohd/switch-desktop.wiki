@@ -27,10 +27,16 @@ Switch's <b>Windows</b> version is free and open source (please 🙏 consider do
 meanwhile the <b>macOS</b> version is paid and closed sourced.
 </details>
 
+<details>
+ <summary><b>How do set it up?</b></summary>
+Switch's <b>Windows</b> version is free and open source (please 🙏 consider donating, to keep the good work going)<br>
+meanwhile the <b>macOS</b> version is paid and closed sourced.
+</details>
 
 
-* ### [What does Switch do?](/about)
-* ### [How do I setup Switch on macOS?](/about)
-* ### [How to use Switch?](/about)
-* ### [Is Switch free or paid?](/about)
-* ### [MacOS Can't find my newly installed apps on Switch's dock, what do I do?](/about)
+<details>
+ <summary><b>(macOS) Can't find my newly installed apps on Switch's dock, what do I do?</b></summary>
+Switch's <b>Windows</b> version is free and open source (please 🙏 consider donating, to keep the good work going)<br>
+meanwhile the <b>macOS</b> version is paid and closed sourced.
+</details>
+
