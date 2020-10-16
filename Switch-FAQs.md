@@ -1,7 +1,7 @@
 👋 Howdy! Here you'll find frequently asked questions (FAQs)
 
 <details>
- <summary><h1>What's Switch?</h1></summary>
+ <summary><h3>What's Switch?</h3></summary>
  ...this is hidden, collapsable content...
 </details>
 
