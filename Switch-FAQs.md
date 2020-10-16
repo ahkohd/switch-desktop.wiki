@@ -1,4 +1,4 @@
-👋 Hello, here you'll find frequently asked questions
+👋 Hello, here you'll find frequently asked questions.
 
 <details>
  <summary><b>What's Switch?</b></summary>
