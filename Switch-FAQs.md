@@ -23,7 +23,7 @@ is only available on <b>macOS</b>.
 
 <details>
  <summary><b>Free or paid?</b></summary>
-Switch's <b>Windows</b> version is free and open source (🙏 please consider donating, to keep the good work going)<br>
+Switch's <b>Windows</b> version is free and open source (please 🙏 consider donating, to keep the good work going)<br>
 meanwhile the <b>macOS</b> version is paid and closed sourced.
 </details>
 
