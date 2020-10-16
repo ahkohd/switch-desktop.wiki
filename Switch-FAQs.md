@@ -3,7 +3,14 @@
 <details>
  <summary><b>What's Switch?</b></summary>
 Switch is a cross-platform key-combo window manager.<br>
-In a nutshell, Switch lets you assign shortcut keys to apps which you can use navigate between these apps at will.
+In a nutshell, Switch lets you assign shortcut keys to apps which you can use navigate<br> between these apps at will.
+</details>
+
+
+<details>
+ <summary><b>What's does Switch do?</b></summary>
+Switch provides you with a dock where you can assign apps to predefined shortcut keys<br>
+After assigning apps, you can switch to your assigned apps using the shortcut keys.
 </details>
 
 
