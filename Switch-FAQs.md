@@ -9,7 +9,7 @@ In a nutshell, Switch lets you assign shortcut keys to apps which you can use na
 
 <details>
  <summary><b>What's does Switch do?</b></summary>
-Switch provides you with a dock where you can assign apps to predefined shortcut keys.<br>
+Switch provides you with a dock where you can assign apps to predefined shortcut keys.<br><br>
 Ten <b>hot-spaces</b> are provided where you can place apps that will be switchable<br>with hot-keys. <br>
 After assigning apps, you can switch to your assigned apps using the shortcut keys.
 </details>
