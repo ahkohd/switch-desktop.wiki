@@ -15,7 +15,7 @@ After assigning apps, you can switch to your assigned apps using the shortcut ke
 On use <b>macOS</b> <kbd>⌥+⌘+(0-9)</kbd> while on <b>Windows 10</b> use <kbd>Alt+(0-9)</kbd> to switch between these apps.
 
 <br><br>
-A <b>tray menu</b> is provided at the menu bar to access other functionalities<br>
+A <b>tray menu</b> is provided at the menu bar (locate the ⚡️ icon) to access other functionalities<br>
 such as <mark>Show/Hide, Expand/Restore, Preferences...</mark>
 </details>
 
