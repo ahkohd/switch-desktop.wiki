@@ -16,7 +16,7 @@ On use <b>macOS</b> <kbd>⌥+⌘+(0-9)</kbd> while on <b>Windows 10</b> use <kbd
 
 <br><br>
 A <b>Tray menu</b> (⚡️ as icon) is provided at the menu bar can be used to access other functionalities<br>
-such as <mark>Show/Hide, Expand/Restore, Preferences...</mark> <br>
+such as <em>Show/Hide, Expand/Restore, Preferences...</em> <br>
 Please not some functionalities are platform specific. As an example, <b>expand/restore</b> menu item<br>
 is only available on <b>macOS</b>.
 </details>
