@@ -10,8 +10,8 @@ In a nutshell, Switch lets you assign shortcut keys to apps which you can use na
 <details>
  <summary><b>What's does Switch do?</b></summary>
 Switch provides you with a dock where you can assign apps to predefined shortcut keys.<br><br>
-Ten <b>hot-spaces</b> are provided where you can place apps that will be switchable<br>with hot-keys. <br>
-After assigning apps, you can switch to your assigned apps using the shortcut keys.
+Ten <b>hot-spaces</b> are provided where you can place apps that will be switchable<br>with hot-keys. <br><br>
+After assigning apps, you can switch to your assigned apps using the shortcut keys. On <b>macOS</b> <kbd>⌥+⌘+(0-9)</kbd>, <b>Windows 10</b> <kbd>Alt+(0-9)</kbd>
 </details>
 
 
