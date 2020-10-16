@@ -16,7 +16,8 @@ On use <b>macOS</b> <kbd>⌥+⌘+(0-9)</kbd> while on <b>Windows 10</b> use <kbd
 
 <br><br>
 A <b>tray menu</b> is provided at the menu bar (locate the ⚡️ icon) to access other functionalities<br>
-such as <mark>Show/Hide, Expand/Restore, Preferences...</mark>
+such as <mark>Show/Hide, Expand/Restore, Preferences...</mark> <br>
+Please not some functionalities are platform specific. As an example, dock only expands/restore on macOS
 </details>
 
 
