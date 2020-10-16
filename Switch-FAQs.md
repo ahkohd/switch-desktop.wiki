@@ -14,7 +14,7 @@ Ten <b>hot-spaces</b> are provided where you can place apps that will be switcha
 After assigning apps, you can switch to your assigned apps using the shortcut keys. <br>
 On use <b>macOS</b> <kbd>⌥+⌘+(0-9)</kbd> while on <b>Windows 10</b> use <kbd>Alt+(0-9)</kbd> to switch between these apps.
 
-<br><br>
+<br>
 A <b>tray menu</b> is provided at the menu bar to access other functionalities such as <mark>Show/Hide, Expand/Restore, Preferences...</mark>
 </details>
 
