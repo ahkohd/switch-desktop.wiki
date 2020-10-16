@@ -1,9 +1,11 @@
 👋 Howdy! Here you'll find frequently asked questions (FAQs)
 
 <details>
- <summary>### [What's Switch?]</summary>
+ <summary>**What's Switch?**</summary>
  ...this is hidden, collapsable content...
 </details>
+
+
 * ### [What does Switch do?](/about)
 * ### [How do I setup Switch on macOS?](/about)
 * ### [How to use Switch?](/about)
