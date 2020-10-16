@@ -2,7 +2,7 @@
 
 <details>
  <summary><b>What's Switch?</b></summary>
- ...this is hidden, collapsable content...
+Switch is a cross-platform key-combo window manager. In a nut shell, Switch let you assign shortcut keys to apps which you can navigate between them at will.
 </details>
 
 
