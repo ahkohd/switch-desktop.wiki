@@ -35,7 +35,7 @@ meanwhile the <b>macOS</b> version is paid and closed sourced.
 
 
 <details>
- <summary><b>(macOS) Can't find my newly installed apps on Switch's dock, what do I do?</b></summary>
+ <summary><b>Can't find my newly installed apps on Switch's dock, what do I do? (macOS)</b></summary>
 Switch's <b>Windows</b> version is free and open source (please 🙏 consider donating, to keep the good work going)<br>
 meanwhile the <b>macOS</b> version is paid and closed sourced.
 </details>
