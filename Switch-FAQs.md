@@ -31,9 +31,7 @@ meanwhile the <b>macOS</b> version is paid and closed sourced.
  <summary><b>Switch requests Accessibility permission, Why? (macOS)</b></summary>
 You need to grant Switch app Accessibility Permission.<br><br>
 
-In other to grant the Switch this permission, Open <em>System Preferences > Security & Privacy</em>, select <em>privacy tab</em>, at the permissions list
-<br>
-to the left, select <b>Accessibility</b>, then at the app list to your right, locate Switch, then check box beside it to grant this permission to Switch.
+In other to grant Switch this permission, Open <em>System Preferences > Security & Privacy</em>, select <em>privacy tab</em>, at the permissions list to the left, select <b>Accessibility</b>, then at the app list to your right, locate Switch, then check box beside it to grant this permission to Switch.
   
 <br>
 Once granted, restart the Switch for the permission to take effect.
