@@ -44,7 +44,7 @@ to refresh the dock or use <em>Refresh</em> option at the <b>Tray menu</b> to re
 </details>
 
 <details>
- <summary><b>Explain <em>Switch's Tray menu > Preferences ... > General</em> will you? (macOS)</b></summary>
+ <summary><b><em>Switch's Tray menu > Preferences ... > General</em> what do I need to know? (macOS)</b></summary>
 If you install a new app and it's not listed among installed apps on Switch's dock, press <kbd>⌘+Shift+`</kbd>
 <br>
 to refresh the dock or use <em>Refresh</em> option at the <b>Tray menu</b> to refresh the dock.
