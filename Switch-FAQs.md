@@ -28,7 +28,7 @@ meanwhile the <b>macOS</b> version is paid and closed sourced.
 </details>
 
 <details>
- <summary><b>Switch requests accessibility permission, Why? (macOS)</b></summary>
+ <summary><b>Switch requests accessibility permission, why? (macOS)</b></summary>
 You need to grant Switch app accessibility permission.<br><br>
 
 In other to grant Switch this permission, Open <em>System Preferences > Security & Privacy</em>, select <em>Privacy tab</em>, at the permissions list to the left, select <em>Accessibility</em>, then at the app list to your right, <em>locate Switch, then check box beside it to grant permission.</em>
@@ -38,7 +38,7 @@ Once granted, restart the Switch for the permission to take effect.
 
 
 <details>
- <summary><b>Newly installed apps not listed at Switch's dock? (macOS)</b></summary>
+ <summary><b>Newly installed apps not listed at Switch's dock. What do I do? (macOS)</b></summary>
 If you install a new app and it's not listed among installed apps on Switch's dock, press <kbd>⌘+Shift+`</kbd>
 <br>
 to refresh the dock or use <em>Refresh</em> option at the <b>Tray menu</b> to refresh the dock.
