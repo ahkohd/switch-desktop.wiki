@@ -29,7 +29,7 @@ meanwhile the <b>macOS</b> version is paid and closed sourced.
 
 <details>
  <summary><b>Switch requests Accessibility permission, Why? (macOS)</b></summary>
-Accessibility permission is required by Switch.<br><br>
+You need to grant Switch app Accessibility Permission.<br><br>
 
 In other to grant the Switch this permission, Open <em>System Preferences > Security & Privacy</em>, select <em>privacy tab</em>, at the permissions list
 <br>
