@@ -36,7 +36,7 @@ meanwhile the <b>macOS</b> version is paid and closed sourced.
 
 <details>
  <summary><b>Newly installed apps not listed at Switch's dock, what do I do? (macOS)</b></summary>
-Switch's <b>Windows</b> version is free and open source (please 🙏 consider donating, to keep the good work going)<br>
-meanwhile the <b>macOS</b> version is paid and closed sourced.
+If you install a new app and it's not listed among installed apps on<br>
+Switch's dock, press <kbd>⌘+Shift+`</kbd> or use <em>Refresh</em> option at the **Tray menu** to refresh the dock.
 </details>
 
