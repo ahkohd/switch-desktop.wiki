@@ -35,7 +35,7 @@ In other to grant the Switch this permission, Open <em>System Preferences > Secu
 <br>
 to the left, select <b>Accessibility</b>,
   
-<br><br>
+<br>
 Once granted, restart the Switch for the permission to take effect.
 </details>
 
