@@ -28,9 +28,9 @@ meanwhile the <b>macOS</b> version is paid and closed sourced.
 </details>
 
 <details>
- <summary><b>Switch requests Accessibility permission? (macOS)</b></summary>
-Switch's <b>Windows</b> version is free and open source (please 🙏 consider donating, to keep the good work going)<br>
-meanwhile the <b>macOS</b> version is paid and closed sourced.
+ <summary><b>Switch requests Accessibility permission, Why? (macOS)</b></summary>
+<b>Accessibility permission</b> is required by Switch.
+If granted, restart the app for permission to take effect.
 </details>
 
 
