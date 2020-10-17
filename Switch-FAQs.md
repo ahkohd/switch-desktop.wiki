@@ -40,7 +40,7 @@ Once granted, restart Switch for the permission to take effect.
  <summary><b><em>Switch's Tray menu > Preferences ... > General</em>, what do I need to know? (macOS)</b></summary>
 If you install a new app and it's not listed among installed apps on Switch's dock, press <kbd>⌘+Shift+`</kbd>
 <br>
-to refresh the dock or use <em>Refresh</em> option at the <b>Tray menu</b> to refresh the dock.
+to refresh the dock or use <em>Refresh</em> option at the <em>Tray menu</em> to refresh the dock.
 </details>
 
 <details>
