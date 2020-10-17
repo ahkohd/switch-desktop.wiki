@@ -38,9 +38,17 @@ Once granted, restart Switch for the permission to take effect.
 
 <details>
  <summary><b><em>Switch's Tray menu > Preferences ... > General</em>, what do I need to know? (macOS)</b></summary>
-If you install a new app and it's not listed among installed apps on Switch's dock, press <kbd>⌘+Shift+`</kbd>
+<ul>
+<li><b>Label Hotkeys:</b> If <em>Yes</em> it labels Hot apps with number at the dock. If set to <em>No</em>, it removes the <br>
+the numbering labels.
+</li>
+<li><b>Search for installed apps:</b> If set to <em>Moderately</em>, Switch does a moderate search for apps at your <em>Applications folder</em>.
 <br>
-to refresh the dock or use <em>Refresh</em> option at the <em>Tray menu</em> to refresh the dock.
+If set to <em>Extensively</em>, Switch will search your hard drive extensively for all installed apps. Please note, <em>extensive</em> search
+<br>
+might take some time and should be used seldomly.
+</li>
+</ul>
 </details>
 
 <details>
