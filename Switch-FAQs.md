@@ -34,7 +34,7 @@ You need to grant Switch app accessibility permission.<br><br>
 
 In other to grant Switch this permission, Open <em>System Preferences > Security & Privacy</em>, select <em>Privacy tab</em>, at the permissions list to the left, select <em>Accessibility</em>, then at the app list to your right, <em>locate Switch, then check box beside it to grant permission.</em>
   
-Once granted, restart the Switch for the permission to take effect.
+Once granted, restart Switch for the permission to take effect.
 </details>
 
 
