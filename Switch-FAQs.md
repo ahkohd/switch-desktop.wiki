@@ -33,7 +33,7 @@ Accessibility permission is required by Switch.<br><br>
 
 In other to grant the Switch this permission, Open <em>System Preferences > Security & Privacy</em>, select <em>privacy tab</em>, at the permissions list
 <br>
-to the left, select <b>Accessibility</b>,
+to the left, select <b>Accessibility</b>, then at the app list to your right, locate Switch, then check box beside it to grant this permission to Switch.
   
 <br>
 Once granted, restart the Switch for the permission to take effect.
