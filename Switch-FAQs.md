@@ -28,7 +28,7 @@ meanwhile the <b>macOS</b> version is paid and closed sourced.
 </details>
 
 <details>
- <summary><b>How do set it up?</b></summary>
+ <summary><b>Switch requests Accessibility permission? (macOS)</b></summary>
 Switch's <b>Windows</b> version is free and open source (please 🙏 consider donating, to keep the good work going)<br>
 meanwhile the <b>macOS</b> version is paid and closed sourced.
 </details>
