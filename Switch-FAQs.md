@@ -12,7 +12,7 @@ In a nutshell, Switch lets you assign shortcut keys to apps and use them to navi
 Switch provides you with a dock where you can assign apps to predefined shortcut keys.<br><br>
 Ten <b>Hot-spaces</b> are provided where you can place apps that will be switchable<br>with hot-keys. <br><br>
 After assigning apps, you can switch to your assigned apps using the shortcut keys. <br>
-On use <b>macOS</b> <kbd>⌥+⌘+(0-9)</kbd>,On <b>Windows 10</b> use <kbd>Alt+(0-9)</kbd> to switch between these apps.
+On use <b>macOS</b> <kbd>⌥+⌘+(0-9)</kbd>, on <b>Windows 10</b> use <kbd>Alt+(0-9)</kbd> to switch between these apps.
 
 <br><br>
 A <b>Tray menu</b> (⚡️ as icon) is provided at the menu bar can be used to access other functionalities<br>
